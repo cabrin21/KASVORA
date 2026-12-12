@@ -4,13 +4,12 @@ import { getAuth, GoogleAuthProvider } from "firebase/auth";
 import { getAnalytics } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCGJF5wV3w3OY6nqNQT5ckh_S1piDPVV6A",
-  authDomain: "streamke-bcb5a.firebaseapp.com",
-  projectId: "streamke-bcb5a",
-  storageBucket: "streamke-bcb5a.firebasestorage.app",
-  messagingSenderId: "928701825981",
-  appId: "1:928701825981:web:305b2d63280bb526b1c8d4",
-  measurementId: "G-BG5PGB8JYB"
+  apiKey: "AIzaSyAJJhlRssl780KMtPwv5-DfOjVy0FSh11U",
+  authDomain: "kasvora-271e1.firebaseapp.com",
+  projectId: "kasvora-271e1",
+  storageBucket: "kasvora-271e1.firebasestorage.app",
+  messagingSenderId: "750569928417",
+  appId: "1:750569928417:web:c9e3f39b13157c608de9a0"
 };
 
 
